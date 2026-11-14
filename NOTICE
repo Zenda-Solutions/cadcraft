@@ -175,8 +175,7 @@ Original src/avx2/fdct.rs opening notice
 
 
 PDF import dependency notices
-=============================
-
+======================
 The PDF import mapping and synthetic tests derive from CADCraft PR #2787,
 commit ec17f63f189d1dccf91357701f9bba243ca88dd5 (MIT OR Apache-2.0).
 Local adaptations retain the project licences.
@@ -361,3 +360,5 @@ DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
 THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+=======
+Modifications by Zenda Solutions (2026): Work event channel, Theo mascot button, sharing through Work, no upstream update checks or ArtCraft community links in the Zenda build. Based on CADCraft by the ArtCraft team. The Zenda build carries no ArtCraft Marks.
