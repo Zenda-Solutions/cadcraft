@@ -7856,7 +7856,7 @@ dependencies = [
 [[package]]
 name = "zenda-theo"
 version = "0.1.0"
-source = "git+https://github.com/Zenda-Solutions/wordcraft?rev=3a984be52708e110d2a4fa0f427555cbb7b88091#3a984be52708e110d2a4fa0f427555cbb7b88091"
+source = "git+https://github.com/Zenda-Solutions/wordcraft?rev=8af4c86a406650504a3405729b0a8aa38e6ea661#8af4c86a406650504a3405729b0a8aa38e6ea661"
 dependencies = [
  "egui",
  "serde",
