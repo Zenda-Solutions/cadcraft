@@ -1,6 +1,6 @@
 # Zenda build of CADCraft for Work
 
-Based on upstream v0.20.1. Feature `zenda` adds a bounded `work.events` queue
+Based on upstream v0.21.0. Feature `zenda` adds a bounded `work.events` queue
 (drained by Work over the authenticated control channel), the orange Theo mascot
 button at the right end of the tool bar, and Share through Work (the toolbar and
 menu `share` command queues `work.share` with path, name and unsaved state; the
@@ -19,7 +19,7 @@ SHA-256 `87770f80…bbeb4`). Button: #EA6C1E with black text, keyboard focus and
 localized AccessKit name (es/en/pt-BR). New strings are in `es.tsv` and `pt_br.tsv`.
 
 Packaging: `pwsh zenda/package.ps1 -Z 1`; workflow `Zenda` publishes immutable
-`zenda-v0.20.1-z<n>` GitHub releases. Verify size and SHA-256 before editing
+`zenda-v0.21.0-z<n>` GitHub releases. Verify size and SHA-256 before editing
 Work's manifest.
 
 ## Checks

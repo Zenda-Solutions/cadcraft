@@ -1,5 +1,5 @@
 # Zenda's build for Work: tests the zenda patches and packs the portable zip as a workflow artifact.
-# A tag `zenda-v<version>-z<n>` (for example zenda-v0.20.1-z1) also publishes the zip as a GitHub
+# A tag `zenda-v<version>-z<n>` (for example zenda-v0.21.0-z1) also publishes the zip as a GitHub
 # release of this public fork; Work's manifest downloads it from there, like upstream's releases.
 name: Zenda
 
@@ -22,7 +22,7 @@ jobs:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Pinned fonts (same revision as upstream v0.20.1)
+      - name: Pinned fonts (same revision as upstream v0.21.0)
         shell: pwsh
         run: |
           git clone --filter=blob:none https://github.com/storytold/craft-fonts ..\craft-fonts
